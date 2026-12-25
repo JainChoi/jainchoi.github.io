@@ -9,9 +9,9 @@ author_profile: true
 .research-main { max-width: 900px; }
 .research-main h2 { margin: 1.25em 0 .45em; letter-spacing: -.018em; font-size: 1.31em; }
 .archive > .page__title { margin: 0; letter-spacing: -.03em; }
-.research-main .dissertation-title { margin: 0 0 .45em; font-size: 1.09em; }
-.research-main .intro { margin: 0 0 .75em; max-width: 80ch; font-size: .94em; line-height: 1.55; }
-.research-main .intro + .intro { margin-bottom: 1.42em; }
+.research-main .dissertation-title { margin: 0; font-size: 1.09em; }
+.research-main .dissertation-overview { margin-bottom: 1.65em; }
+.research-main #dissertation-overview { scroll-margin-top: 9rem; }
 .research-main .paper { margin: 0 0 1.22em; scroll-margin-top: 5rem; }
 .research-main .paper:last-child { margin-bottom: 0; }
 .research-main .chapter { margin: 0 0 .14em; color: #5d686f; font-size: .805em; line-height: 1.5; font-weight: 600; }
@@ -35,7 +35,7 @@ author_profile: true
 @media (max-width: 690px) {
   .research-main h2 { margin-top: 1.1em; }
   .research-main .chapter { font-size: .83em; }
-  .research-main .intro, .research-main .actions { font-size: .965em; }
+  .research-main .actions { font-size: .965em; }
   .research-main .actions { line-height: 1.7; }
   .research-main summary { padding: .08em 0; }
   .research-main .secondary { top: .08em; }
@@ -53,8 +53,15 @@ author_profile: true
 <div class="research-main">
   <h2>Dissertation Project</h2>
   <p class="dissertation-title"><em>Discrimination and the Boundaries of Political Inclusion</em></p>
-  <p class="intro">My dissertation examines when discrimination becomes a basis for solidarity across social groups and national borders. I am particularly interested in how people come to recognize a familiar injustice in the treatment of others and when that recognition translates into support for their inclusion or protection.</p>
-  <p class="intro">Drawing on survey data from Europe, the United States, and Africa, I examine how reported discrimination relates to whom people are willing to admit into their country, whom they believe their government should protect, and whom they would accept as neighbors.</p>
+  <div class="actions dissertation-overview">
+    <details>
+      <summary aria-label="Overview of Discrimination and the Boundaries of Political Inclusion">[overview]</summary>
+      <div class="body" id="dissertation-overview">
+        <p>My dissertation examines when discrimination becomes a basis for solidarity across social groups and national borders. I am particularly interested in how people come to recognize a familiar injustice in the treatment of others and when that recognition translates into support for their inclusion or protection.</p>
+        <p>Drawing on survey data from Europe, the United States, and Africa, I examine how reported discrimination relates to whom people are willing to admit into their country, whom they believe their government should protect, and whom they would accept as neighbors.</p>
+      </div>
+    </details>
+  </div>
 
   <article class="paper" id="europe" aria-labelledby="europe-title">
     <p class="chapter">Chapter 1 · Europe<span class="state">Working paper</span></p>
@@ -76,7 +83,7 @@ author_profile: true
     <h3 class="title" id="united-states-title"><em>Who Deserves Protection? Personal Discrimination and American Attitudes toward Humanitarian Policy</em></h3>
     <div class="actions">
       <details>
-        <summary aria-label="Overview for Who Deserves Protection? Personal Discrimination and American Attitudes toward Humanitarian Policy">[overview]</summary>
+        <summary aria-label="Abstract for Who Deserves Protection? Personal Discrimination and American Attitudes toward Humanitarian Policy">[abstract]</summary>
         <div class="body">
           <p>Are individuals who have experienced discrimination themselves more supportive of humanitarian policies toward others? Does this relationship vary across racial and ethnic groups? This chapter examines how Americans’ personal experiences of racial or ethnic discrimination relate to their support for refugee admission and humanitarian assistance abroad.</p>
           <p>Using the American National Election Studies, I examine how reports of personal racial or ethnic discrimination relate to support for admitting Syrian refugees in 2016 and refugees fleeing war, persecution, or natural disasters in 2020. In 2024, the survey asked about humanitarian assistance to Palestinians in Gaza, allowing me to explore whether the relationship extends to assistance abroad.</p>
@@ -90,7 +97,7 @@ author_profile: true
     <h3 class="title" id="africa-title"><em>The Boundaries of Solidarity: Discrimination and Intergroup Tolerance in Africa</em></h3>
     <div class="actions">
       <details>
-        <summary aria-label="Overview for The Boundaries of Solidarity: Discrimination and Intergroup Tolerance in Africa">[overview]</summary>
+        <summary aria-label="Abstract for The Boundaries of Solidarity: Discrimination and Intergroup Tolerance in Africa">[abstract]</summary>
         <div class="body">
           <p>Are individuals who have experienced discrimination more tolerant of other groups? Can the same form of discrimination be associated with greater acceptance of one group and greater rejection of another? This chapter examines how the relationship between personal experiences of discrimination and intergroup tolerance varies across African societies.</p>
           <p>Using Afrobarometer surveys across African countries, I compare each respondent’s attitudes toward four groups of prospective neighbors. These include people of a different religion, people of a different ethnicity, immigrants or foreign workers, and gay and lesbian people.</p>
